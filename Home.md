@@ -4,7 +4,7 @@ npm i
 # Run   
 npm start  
 
-# Expo GO  
+# Expo Go  
 Download the expo application and scan the QR to test from your mobile  
 
 # Some updates to consider (already installed)  
