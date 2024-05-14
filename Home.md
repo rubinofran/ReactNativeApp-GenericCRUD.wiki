@@ -1,7 +1,13 @@
-# Run  
-npm start
+# Get started  
+npm i  
 
-# some updates to consider  
+# Run   
+npm start  
+
+# Expo GO  
+Download the expo application and scan the QR to test from your mobile  
+
+# Some updates to consider (already installed)  
 npm install expo@latest  
-npm install @expo/metro-runtime@3.2.1 
-npm install react-native@0.74.1   
+npm install @expo/metro-runtime@3.2.1  
+npm install react-native@0.74.1  
